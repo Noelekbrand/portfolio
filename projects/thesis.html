@@ -1,184 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Coming Soon — Noel Ekbrand</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css">
-    <style>
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            color: #7dd3fc;
-            text-decoration: none;
-            font-size: 0.9rem;
-            padding: 40px 40px 0;
-            transition: opacity 0.2s;
-        }
-        .back-link:hover { opacity: 0.7; }
-
-        .upcoming-wrap {
-            min-height: 80vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 60px 40px;
-        }
-        .upcoming-inner {
-            max-width: 560px;
-            text-align: center;
-        }
-
-        /* Animated dots indicator */
-        .upcoming-icon {
-            width: 72px;
-            height: 72px;
-            border-radius: 20px;
-            background: #111827;
-            border: 1px solid #1f2937;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 32px;
-            gap: 7px;
-        }
-        .dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: #1D9E75;
-            animation: pulse 1.4s ease-in-out infinite;
-        }
-        .dot:nth-child(2) { animation-delay: 0.2s; background: #7dd3fc; }
-        .dot:nth-child(3) { animation-delay: 0.4s; background: #2d3748; }
-        @keyframes pulse {
-            0%, 80%, 100% { transform: scale(0.7); opacity: 0.4; }
-            40% { transform: scale(1); opacity: 1; }
-        }
-
-        .upcoming-eyebrow {
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: #1D9E75;
-            margin-bottom: 16px;
-        }
-        .upcoming-inner h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-            margin-bottom: 16px;
-            line-height: 1.2;
-        }
-        .upcoming-inner p {
-            color: #9ca3af;
-            font-size: 1rem;
-            line-height: 1.75;
-            margin-bottom: 40px;
-        }
-
-        /* Project name slot — edit this per page */
-        .project-name {
-            display: inline-block;
-            background: #111827;
-            border: 1px solid #2d3748;
-            border-radius: 10px;
-            padding: 14px 24px;
-            font-size: 1rem;
-            font-weight: 500;
-            color: #e6edf3;
-            margin-bottom: 40px;
-            font-family: "SF Mono", "Fira Code", monospace;
-        }
-        .project-name span {
-            color: #7dd3fc;
-        }
-
-        .upcoming-links {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-        .upcoming-links a {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 11px 24px;
-            border-radius: 8px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            text-decoration: none;
-            transition: all 0.2s;
-        }
-        .btn-ghost {
-            background: transparent;
-            color: #9ca3af;
-            border: 1px solid #2d3748;
-        }
-        .btn-ghost:hover { background: #1f2937; color: #e6edf3; }
-
-        @media (max-width: 600px) {
-            .back-link { padding: 24px 20px 0; }
-            .upcoming-wrap { padding: 40px 20px; }
-            .upcoming-inner h1 { font-size: 1.7rem; }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autonomous homing for industrial robots, Noel Ekbrand</title>
+  <meta name="description" content="A RobotStudio Add-In that plans a collision free path home for an ABB robot after an unexpected stop. Master's thesis with Alfa Laval.">
+  <link rel="canonical" href="https://noelekbrand.github.io/portfolio/projects/thesis.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Autonomous homing for industrial robots, Noel Ekbrand">
+  <meta property="og:description" content="A RobotStudio Add-In that plans a collision free path home for an ABB robot after an unexpected stop. Master's thesis with Alfa Laval.">
+  <meta property="og:url" content="https://noelekbrand.github.io/portfolio/projects/thesis.html">
+  <meta property="og:image" content="https://noelekbrand.github.io/portfolio/assets/img/thesis/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1D1F">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
 </head>
-
 <body>
-
-<a href="../index.html" class="back-link">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-        <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Back to portfolio
-</a>
-
-<div class="upcoming-wrap">
-    <div class="upcoming-inner">
-
-        <div class="upcoming-icon">
-            <div class="dot"></div>
-            <div class="dot"></div>
-            <div class="dot"></div>
-        </div>
-
-        <p class="upcoming-eyebrow">Work in progress</p>
-
-        <!-- ↓ Change this title per project ↓ -->
-        <h1>Master's thesis — Alfa Laval Coming soon</h1>
-
-        <!-- ↓ Change this to the project name ↓ -->
-        <div class="project-name">
-            <span>//</span> Robotic Motion Planning &amp; Safe Homing
-        </div>
-
-        <p>
-            This page is still being written.<br>
-            Check back soon or have a look at the rest of the portfolio.
-        </p>
-
-        <div class="upcoming-links">
-            <a href="../index.html" class="btn-ghost">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                    <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                Back to portfolio
-            </a>
-            <a href="https://github.com/Noelekbrand?tab=repositories" target="_blank" class="btn-ghost">
-                GitHub
-            </a>
-        </div>
-
-    </div>
-</div>
-
-<footer>
-    © 2026 Noel Ekbrand — Robotics &amp; Automation Engineer
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/img/brand/monogram.svg" alt="" width="32" height="32">Noel Ekbrand</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="../index.html#work" aria-current="page">Work</a>
+      <a href="../about.html">About</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="../CV_Noel_Ekbrand_2026.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero">
+  <div class="wrap read">
+    <a class="back" href="../index.html#work">&larr; All projects</a>
+    <p class="label">Master's thesis with Alfa Laval, 2026</p>
+    <h1>Autonomous homing for industrial robots</h1>
+    <p class="case-lead">A RobotStudio Add-In that plans a collision free path home for an ABB robot after an unexpected stop.</p>
+    <div class="case-meta"><div><span class="label">Role</span><span>Solo thesis</span></div><div><span class="label">Setting</span><span>Robot cell, simulation</span></div><div><span class="label">Robot</span><span>ABB IRB 4600</span></div></div>
+  </div>
+</section><div class="wrap"><figure class="case-cover"><img src="../assets/img/thesis/cover.jpg" width="2000" height="1125" alt="The robot cell rendered with the obstacles as transparent orange collision zones"></figure></div><div class="wrap read case-body"><section><h2>Problem</h2><p>When a robot stops in the middle of a job, someone has to jog it back to its home position by hand. That means downtime and an operator working close to the robot. Alfa Laval wanted to know if the robot could find its own way home in a fixed, fully known cell.</p></section><section><h2>My role</h2><p>I did the thesis on my own, on site with Alfa Laval and supervised from Lund University. I set the requirements with their engineers, rebuilt the cell in RobotStudio, and wrote and tested all the planners.</p></section><figure><img src="../assets/img/thesis/cell-robotstudio.jpg" width="1532" height="920" alt="The cell rebuilt in RobotStudio" loading="lazy"><figcaption>The cell rebuilt in RobotStudio.</figcaption></figure><section><h2>Solution</h2><p>I built three homing methods and compared them under the same conditions:</p><ul><li>A Cartesian A* planner in Python that plans the tool path</li><li>RRT Connect running inside RobotStudio</li><li>A joint space A* planner, also inside RobotStudio</li></ul><p>All three run from one custom RobotStudio Add-In in C#. The Add-In validates every path for collisions before the robot moves. I also added a batch tool to run many targets in a row, and a small TSP solver that picks an efficient order to visit several targets.</p></section><figure><img src="../assets/img/thesis/addin-toolbar.png" width="815" height="97" alt="The Add-In toolbar in RobotStudio" loading="lazy"><figcaption>The Add-In's toolbar in RobotStudio.</figcaption></figure><figure><video src="../assets/video/thesis-rrt-obstacle.mp4" poster="../assets/img/thesis/rrt-obstacle-poster.jpg" width="1280" height="566" autoplay muted loop playsinline preload="metadata" aria-label="Animation of the robot moving around a wall"></video><figcaption>RRT Connect finds a way around the wall in the obstacle challenge.</figcaption></figure><figure><img src="../assets/img/thesis/paths-targets.jpg" width="1532" height="579" alt="Planned paths to the test targets" loading="lazy"><figcaption>Planned paths to the test targets.</figcaption></figure><figure><img src="../assets/img/thesis/tsp-route.jpg" width="716" height="502" alt="Route picked by the TSP solver" loading="lazy"><figcaption>Visiting order picked by the TSP solver.</figcaption></figure><section><h2>Result</h2><p>I tested each planner on seven targets around an ABB IRB 4600: five homing cases plus an obstacle challenge between two targets on opposite sides of a wall. RRT Connect and joint space A* solved all six cases. Cartesian A* was by far the fastest, under 0.12 seconds per path, but solved four. The slowest run took about 29 seconds. The results give Alfa Laval a basis for choosing a method for a future homing solution that runs outside RobotStudio.</p><div class="stats"><div class="stat"><b>6/6</b><span>cases solved by RRT Connect and joint space A*</span></div><div class="stat"><b>&lt;0.12 s</b><span>per path with Cartesian A*</span></div><div class="stat"><b>3</b><span>planners in one Add-In</span></div></div></section><figure><img src="../assets/img/thesis/results-chart.png" width="1600" height="900" alt="Chart comparing success rate and planning time for the three planners" loading="lazy"><figcaption>Success rate and planning time for the three planners. All tests ran in simulation.</figcaption></figure><section><h2>Tools</h2><ul class="tools"><li>RobotStudio</li><li>C#</li><li>Python</li><li>RRT Connect</li><li>A*</li><li>ABB IRB 4600</li></ul></section><nav class="next-case" aria-label="More projects"><span></span><a href="automotive-hil-sim.html">Automotive HIL testbench &rarr;</a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Noel Ekbrand, Mechatronics Engineer, Gothenburg</span>
+    <nav>
+      <a href="mailto:noel.ekbrand@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/noel-ekbrand-6000582b3">LinkedIn</a>
+      <a href="https://github.com/Noelekbrand">GitHub</a>
+    </nav>
+  </div>
 </footer>
-
+<script>
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', function () { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+</script>
 </body>
 </html>

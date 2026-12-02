@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PWM controller with Raspberry Pi HIL testing, Noel Ekbrand</title>
+  <meta name="description" content="Firmware on an Arduino Leonardo that drives three LEDs, tested automatically by a Raspberry Pi with 61 checks.">
+  <link rel="canonical" href="https://noelekbrand.github.io/portfolio/projects/pwm-controller.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PWM controller with Raspberry Pi HIL testing, Noel Ekbrand">
+  <meta property="og:description" content="Firmware on an Arduino Leonardo that drives three LEDs, tested automatically by a Raspberry Pi with 61 checks.">
+  <meta property="og:url" content="https://noelekbrand.github.io/portfolio/projects/pwm-controller.html">
+  <meta property="og:image" content="https://noelekbrand.github.io/portfolio/assets/img/pwm/system-diagram.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1D1F">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/img/brand/monogram.svg" alt="" width="32" height="32">Noel Ekbrand</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="../index.html#work" aria-current="page">Work</a>
+      <a href="../about.html">About</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="../CV_Noel_Ekbrand_2026.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero">
+  <div class="wrap read">
+    <a class="back" href="../index.html#work">&larr; All projects</a>
+    <p class="label">Personal project, 2025</p>
+    <h1>PWM controller with Raspberry Pi HIL testing</h1>
+    <p class="case-lead">Firmware on an Arduino Leonardo that drives three LEDs, tested automatically by a Raspberry Pi with 61 checks.</p>
+    <div class="case-meta"><div><span class="label">Role</span><span>Solo project</span></div><div><span class="label">Setting</span><span>Test bench, embedded C</span></div><div><span class="label">Code</span><span><a href="https://github.com/Noelekbrand/leonardo-pwm-ctrl">GitHub</a></span></div></div>
+  </div>
+</section><div class="wrap"><figure class="case-cover"><img src="../assets/img/pwm/system-diagram.png" width="1600" height="900" alt="System diagram: Raspberry Pi test master talking over USB serial to an Arduino Leonardo that drives three LEDs"></figure></div><div class="wrap read case-body"><section><h2>Problem</h2><p>I wanted a small but realistic HIL setup on cheap hardware: firmware on one board, and a separate test master that checks it without anyone touching it.</p></section><section><h2>My role</h2><p>Solo project. I wrote the firmware, the serial protocol, the Python library and the test suite, and wired the hardware.</p></section><section><h2>Solution</h2><ul><li>Firmware on the ATmega32U4 gives each LED its own state machine: idle, ramping and steady.</li><li>It drives three LEDs with PWM and ramps brightness smoothly using a non blocking timer. A traffic light mode runs a sequence on its own.</li><li>A plain text protocol over USB serial sets each channel from 0 to 100, starts the sequence and reports status. Every command gets an ACK or NACK.</li><li>A Raspberry Pi acts as test master. A Python library sends commands and waits for state changes, and the test suite covers startup, each channel, brightness, the sequence, invalid commands, out of range values and the status format.</li></ul></section><div class="fig-pair"><figure><img src="../assets/img/pwm/hardware.jpg" width="1600" height="1200" alt="Arduino Leonardo, breadboard and Raspberry Pi with LEDs lit" loading="lazy"><figcaption>The bench with the LEDs running.</figcaption></figure><figure><img src="../assets/img/pwm/hardware-lit.jpg" width="1600" height="1200" alt="The same bench in daylight" loading="lazy"><figcaption>Leonardo, breadboard and Raspberry Pi.</figcaption></figure></div><section><h2>Result</h2><p>The suite runs 61 checks automatically and all pass. Unknown commands and out of range values are rejected with a NACK, and the tests check that they are.</p><div class="stats"><div class="stat"><b>61</b><span>checks, all pass</span></div><div class="stat"><b>8</b><span>test functions</span></div><div class="stat"><b>3</b><span>PWM channels</span></div></div></section><figure><a href="../assets/img/pwm/test-run-full.png"><img src="../assets/img/pwm/test-run.png" width="1539" height="1250" alt="Terminal output of the test run: 61 passed, 0 failed" loading="lazy"></a><figcaption>Test run on the Raspberry Pi: 61 passed, 0 failed. Click for the full log.</figcaption></figure><section><h2>Tools</h2><ul class="tools"><li>Arduino (C/C++)</li><li>ATmega32U4</li><li>Raspberry Pi 3</li><li>Python</li><li>Serial protocol</li><li>PWM</li></ul><div class="case-links"><a class="btn btn-ghost" href="https://github.com/Noelekbrand/leonardo-pwm-ctrl">Code on GitHub</a></div></section><nav class="next-case" aria-label="More projects"><a href="automotive-hil-sim.html">&larr; Automotive HIL testbench</a><a href="servo.html">Embedded servo control system &rarr;</a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Noel Ekbrand, Mechatronics Engineer, Gothenburg</span>
+    <nav>
+      <a href="mailto:noel.ekbrand@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/noel-ekbrand-6000582b3">LinkedIn</a>
+      <a href="https://github.com/Noelekbrand">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', function () { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+</script>
+</body>
+</html>

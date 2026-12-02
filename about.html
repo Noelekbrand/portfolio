@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About, Noel Ekbrand</title>
+  <meta name="description" content="Mechatronics engineer in Gothenburg with an M.Sc. from Lund University. Robotics, automation, test and mechatronics.">
+  <link rel="canonical" href="https://noelekbrand.github.io/portfolio/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About, Noel Ekbrand">
+  <meta property="og:description" content="Mechatronics engineer in Gothenburg with an M.Sc. from Lund University. Robotics, automation, test and mechatronics.">
+  <meta property="og:url" content="https://noelekbrand.github.io/portfolio/about.html">
+  <meta property="og:image" content="https://noelekbrand.github.io/portfolio/assets/img/thesis/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1D1F">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/img/brand/monogram.svg" alt="" width="32" height="32">Noel Ekbrand</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html#work">Work</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="CV_Noel_Ekbrand_2026.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero">
+  <div class="wrap read">
+    <p class="label">About</p>
+    <h1 style="margin-top:12px">Where a model meets real hardware</h1>
+  </div>
+</section>
+<div class="wrap read case-body">
+  <p>I'm a mechatronics engineer in Gothenburg with an M.Sc. in Mechanical Engineering from Lund University. I like the point where a model meets real hardware, and finding out why they disagree.</p>
+  <p>In my thesis with Alfa Laval I built a RobotStudio Add-In that plans a collision free path home for an industrial robot. At home I build test benches and prototypes to learn the tools used in industry, from Simulink and CAN to PLC programming.</p>
+  <p>My favourite course was Applied Mechatronics, where the exam meant finding faults the teacher had put into my own circuits. That is still the kind of problem I like best.</p>
+  <p>I'm looking for roles in robotics, automation, test and mechatronics, in Gothenburg or elsewhere in Sweden.</p>
+  <section>
+    <h2>Skills</h2>
+    <table class="skills">
+      <tr><th>Robotics and automation</th><td>RobotStudio, motion planning (RRT Connect, A*), PLC programming in CODESYS (ladder, structured text, HMI), learning TIA Portal</td></tr>
+      <tr><th>Test and simulation</th><td>MATLAB, Simulink, Stateflow, HIL testing, CAN/DBC, pytest, GitHub Actions</td></tr>
+      <tr><th>Programming</th><td>C, C#, Python, Java</td></tr>
+      <tr><th>Electronics and embedded</th><td>Arduino, ESP32, Raspberry Pi, circuit design, soldering, PWM and motor control</td></tr>
+      <tr><th>CAD and prototyping</th><td>SolidWorks, Creo, 3D printing</td></tr>
+      <tr><th>Languages</th><td>Swedish (native), English (fluent)</td></tr>
+    </table>
+  </section>
+  <section id="cv">
+    <h2>CV</h2>
+    <p>One page, updated December 2026.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="CV_Noel_Ekbrand_2026.pdf">Download CV (PDF)</a>
+      <a class="btn btn-ghost" href="mailto:noel.ekbrand@gmail.com">Send an email</a>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Noel Ekbrand, Mechatronics Engineer, Gothenburg</span>
+    <nav>
+      <a href="mailto:noel.ekbrand@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/noel-ekbrand-6000582b3">LinkedIn</a>
+      <a href="https://github.com/Noelekbrand">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', function () { var o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
+</script>
+</body>
+</html>
