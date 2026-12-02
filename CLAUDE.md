@@ -21,7 +21,7 @@ CV_Noel_Ekbrand_2026.pdf    The CV. Replace the file, keep the name, so links ke
 favicon.svg, sitemap.xml, robots.txt
 ```
 
-Every page repeats the same `<head>`, header, footer and the small nav script. When you change one of them, change it on every page. Paths are relative (`../` from `projects/`). Add new pages to `sitemap.xml`.
+Every page repeats the same `<head>`, header, footer and the small nav script. The `<head>` ends with the GoatCounter script (cookie free visitor stats, dashboard at https://noelekbrand.goatcounter.com). Add it to every new page, but not to the redirect pages. When you change one of them, change it on every page. Paths are relative (`../` from `projects/`). Add new pages to `sitemap.xml`.
 
 ## Brand ("Verkstad")
 
