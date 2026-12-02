@@ -1,1 +1,4 @@
-"Videos/DEMO_HIL.MOV" 
+Videos/
+*.mov
+*.MOV
+.DS_Store
