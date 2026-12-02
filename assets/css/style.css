@@ -225,3 +225,17 @@ figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 10px; }
   .stat { display: flex; align-items: baseline; gap: 14px; padding: 14px 16px; }
   .stat b { font-size: 1.4rem; min-width: 3.2em; }
 }
+
+/* Diagram cards: show the whole image with breathing room */
+.card-img-fit { background: var(--bg); }
+.card-img-fit img { object-fit: contain; padding: 20px; }
+
+/* About: portrait to the left of the intro text */
+.about-intro { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: start; }
+.about-intro > div > p:first-child { margin-top: 0; }
+.portrait { margin: 0; }
+.portrait img { width: 100%; height: auto; border-radius: 6px; display: block; }
+@media (max-width: 640px) {
+  .about-intro { grid-template-columns: 1fr; gap: 20px; }
+  .portrait { max-width: 160px; }
+}
