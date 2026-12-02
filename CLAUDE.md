@@ -63,7 +63,6 @@ Copy an existing case page (for example `projects/servo.html`) as the starting p
 - The servo course code is not published and should not be linked.
 - PWM project: 61 checks in 8 test functions, all pass. There is no error state.
 - Case 4 (PLC, TIA Portal) is shown as "In progress" until it is built. The ESP32 robot car stays in Also built as in progress until it is finished with CAD renders.
-- The Stateflow image on the HIL page is a placeholder until a real screenshot exists.
 
 ## Workflow
 
